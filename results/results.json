@@ -1,0 +1,30 @@
+{
+  "preset": "standard",
+  "gpu": "Tesla T4",
+  "pre_pairs": 4000000,
+  "mid_pairs": 700000,
+  "pre_steps": 4000,
+  "mid_steps": 300,
+  "final": {
+    "yours_pre": {
+      "tricky_top1_pct": 42.0,
+      "tricky_n": 191161,
+      "general_top1_pct": 75.7
+    },
+    "yours_mid": {
+      "tricky_top1_pct": 60.5,
+      "tricky_n": 191161,
+      "general_top1_pct": 75.2
+    },
+    "authors_pre": {
+      "tricky_top1_pct": 51.7,
+      "tricky_n": 191161,
+      "general_top1_pct": 83.5
+    },
+    "authors_mid": {
+      "tricky_top1_pct": 69.2,
+      "tricky_n": 191161,
+      "general_top1_pct": 83.6
+    }
+  }
+}

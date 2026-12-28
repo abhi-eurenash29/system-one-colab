@@ -1,0 +1,14 @@
+system-one-colab
+
+This project is a modified version of code from system-one-from-scratch
+(https://github.com/VizuaraAI/system-one-from-scratch) by Vizuara AI Labs,
+licensed under the Apache License, Version 2.0.
+
+clm_colab.py and notebooks/1_train.ipynb are derived from pipeline/train_heads.py
+and pipeline/final_eval.py in that project. Main changes: runs on a single Google
+Colab GPU instead of Modal, trains on a subset of the data, starts with a centred
+first layer, and warms up the learning rate.
+
+notebooks/1_train.ipynb can optionally download and run the fine-tuning and
+evaluation scripts from CLM (https://github.com/Contrastive-LM/CLM), also under the
+Apache License, Version 2.0. Those scripts are not included here.
